@@ -2,7 +2,7 @@ import axios from "axios";
 
 const api = axios.create({
   // root address of backend server.
-  baseURL: "https://lettercraftai-backend.onrender.com/api"          //http://localhost:8080/api
+  baseURL: "http://localhost:8080/api"         //"https://lettercraftai-backend.onrender.com/api"
 });
 
 api.interceptors.request.use((config) => {
