@@ -6,7 +6,8 @@ An AI-powered full-stack web application that generates professional letters and
 
 ## 🚀 Live Deployment
 
-[Live Demo](https://lettercraftai-frontend.onrender.com)
+[Live Demo](https://lettercraftai-frontend-ymog.onrender.com)
+Backend: https://lettercraftai-backend-9a2m.onrender.com
 
 👉 Try it live and generate letters instantly!
 
