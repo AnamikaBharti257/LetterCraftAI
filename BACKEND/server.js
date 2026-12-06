@@ -14,7 +14,7 @@ const allowedOrigins = [
   "https://hoppscotch.io",
   "https://hoppscotch.app",
   "http://localhost:5173", // local frontend
-  "https://lettercraftai-frontend.onrender.com"
+  "https://lettercraftai-frontend-ymog.onrender.com"
 ];
 
 app.use(cors({
